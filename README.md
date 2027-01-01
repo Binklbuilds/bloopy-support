@@ -1,3 +1,3 @@
-# Bloopy: support and privacy
+# Splooshy: support and privacy
 
-The public support and privacy page of the game Bloopy.
+The public support and privacy page of the game Splooshy.
